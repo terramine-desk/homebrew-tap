@@ -1,8 +1,8 @@
 class Tdesk < Formula
   desc "Manage Terramine Desk tasks from the terminal"
   homepage "https://github.com/terramine-desk/tdesk"
-  url "https://github.com/terramine-desk/tdesk/releases/download/v1.2.0/tdesk-1.2.0.tar.gz"
-  sha256 "77e24bf9db75c62fe8eb207648c18401e45d779e80fb37470470ee312a74b79a"
+  url "https://github.com/terramine-desk/tdesk/releases/download/v1.2.1/tdesk-1.2.1.tar.gz"
+  sha256 "10f2f65994a5d99ee0ba40597a9d01c71fab4bcf25f26a61c11963c8b67f17ec"
 
   depends_on "python@3.12"
 
