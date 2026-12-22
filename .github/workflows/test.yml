@@ -1,0 +1,28 @@
+name: Test the published formula
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [Formula/tdesk.rb, .github/workflows/test.yml]
+
+permissions:
+  contents: read
+
+jobs:
+  install:
+    runs-on: macos-latest
+    timeout-minutes: 15
+    env:
+      HOMEBREW_NO_ANALYTICS: "1"
+      HOMEBREW_NO_INSTALL_CLEANUP: "1"
+    steps:
+      - name: Install the public formula and run its offline tests
+        run: |
+          brew tap terramine-desk/tap
+          test "$(git -C "$(brew --repository terramine-desk/tap)" rev-parse HEAD)" = "$GITHUB_SHA"
+          if brew commands | grep -qx trust; then
+            brew trust --formula terramine-desk/tap/tdesk
+          fi
+          brew install terramine-desk/tap/tdesk
+          brew test terramine-desk/tap/tdesk
+          tdesk --version
