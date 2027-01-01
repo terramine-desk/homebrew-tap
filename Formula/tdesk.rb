@@ -1,8 +1,8 @@
 class Tdesk < Formula
   desc "Manage Desk tasks and projects and call workspace APIs"
   homepage "https://github.com/terramine-desk/tdesk"
-  url "https://github.com/terramine-desk/tdesk/releases/download/v1.5.1/tdesk-1.5.1.tar.gz"
-  sha256 "51925c91e9d6798130dc19253136934b5edf7da9440063fd89696c6d6d456b7a"
+  url "https://github.com/terramine-desk/tdesk/releases/download/v1.5.2/tdesk-1.5.2.tar.gz"
+  sha256 "8e17be37150668167ce22835fb201926943e55e5d5303dd282869745a8886dd5"
 
   depends_on "python@3.12"
 
